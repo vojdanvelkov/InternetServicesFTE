@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HotelApiEF.BLL/HotelApiEF.BLL.csproj" />
+  <Project Path="HotelApiEF.DAL/HotelApiEF.DAL.csproj" />
+  <Project Path="HotelApiEF.Tests/HotelApiEF.Tests.csproj" />
+  <Project Path="HotelApiEF/HotelApiEF.Api.csproj" />
+</Solution>
